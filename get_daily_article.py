@@ -529,7 +529,7 @@ class SmartBookSplitter:
     BLOCK_TAGS = ['p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'div', 'blockquote']
     SENTENCE_ENDERS = ['。', '！', '？', '；', '”', '’', '.', '!', '?', ';', '"', "'"]
 
-    def __init__(self, history_file=LIT_HISTORY_FILE, split_size=6000):
+    def __init__(self, history_file=LIT_HISTORY_FILE, split_size=3000):
         self.history_file = history_file
         self.split_size = split_size
         self.progress_map = self._load_progress()
