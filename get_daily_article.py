@@ -29,8 +29,10 @@ USER_AGENTS = [
     'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 ]
 
-HISTORY_FILE = "sync_history_b.txt"
-LIT_HISTORY_FILE = "sync_history_lit_final_b.txt"
+LEDGER_DIR = "Ledger"
+os.makedirs(LEDGER_DIR, exist_ok=True)
+HISTORY_FILE = os.path.join(LEDGER_DIR, "sync_history_b.txt")
+LIT_HISTORY_FILE = os.path.join(LEDGER_DIR, "sync_history_lit_final_b.txt")
 
 GLOBAL_EPUB_ARTICLES = []
 
