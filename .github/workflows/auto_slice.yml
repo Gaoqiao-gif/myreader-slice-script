@@ -57,11 +57,11 @@ jobs:
       - name: Post-run diagnostics (sync_history and ledger)
         if: always()
         run: |
-          echo "=== Generated sync_history*.txt files ==="
-          ls -la sync_history*.txt 2>/dev/null || echo "No sync_history*.txt found"
+          echo "=== Generated Ledger/sync_history*.txt files ==="
+          ls -la Ledger/sync_history*.txt 2>/dev/null || echo "No Ledger/sync_history*.txt found"
 
           echo "=== Literature ledger content ==="
-          for f in sync_history_lit_final_b.txt sync_history_b.txt; do
+          for f in Ledger/sync_history_lit_final_b.txt Ledger/sync_history_b.txt; do
             if [ -f "$f" ]; then
               echo "--- $f ---"
               cat "$f"
@@ -80,11 +80,11 @@ jobs:
           git status
 
           # 若账本文件名与脚本变量不同，请在此同步修改；使用 -f 防止被 .gitignore 误屏蔽
-          git add -f sync_history_b.txt sync_history_lit_final_b.txt sync_history*.txt 2>/dev/null || true
+          git add -f Ledger/sync_history_b.txt Ledger/sync_history_lit_final_b.txt Ledger/sync_history*.txt 2>/dev/null || true
 
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: auto-update local book sync histories [skip ci]"
+            git commit -m "chore: auto-update local book sync histories in Ledger [skip ci]"
             git push
           fi
