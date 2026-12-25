@@ -1,1 +1,1 @@
-0001群山回唱 -- 胡赛尼.epub : {"chap_idx": 8, "node_idx": 1, "char_offset": 5137, "finished": false}
+0001群山回唱 -- 胡赛尼.epub : {"chap_idx": 8, "node_idx": 1, "char_offset": 9112, "finished": false}
